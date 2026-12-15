@@ -1,0 +1,193 @@
+﻿cau_hinh,run_name,seed,buoc,phut,test_mae,test_rmse,test_mape_pct
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,1,5,12.6038,19.8508,9.257
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,2,10,12.8154,20.7451,8.504
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,3,15,13.2803,21.6109,9.271
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,4,20,13.4992,22.2423,8.993
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,5,25,13.8445,22.8757,9.471
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,6,30,14.0025,23.3013,9.125
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,7,35,14.2449,23.7861,9.436
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,8,40,14.5339,24.2196,9.529
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,9,45,14.687,24.6023,9.593
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,10,50,14.8741,24.8942,9.732
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,11,55,15.0447,25.1912,9.869
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,12,60,15.3403,25.6388,10.163
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,1,5,12.495,19.7592,9.433
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,2,10,12.8537,20.7591,8.913
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,3,15,13.1682,21.5553,8.624
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,4,20,13.5626,22.3107,9.923
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,5,25,13.8617,22.8932,9.326
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,6,30,14.0703,23.3738,10.42
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,7,35,14.3405,23.8622,10.633
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,8,40,14.4659,24.1677,10.141
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,9,45,14.6571,24.5544,9.798
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,10,50,14.8029,24.8324,10.109
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,11,55,15.0769,25.1814,10.119
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,12,60,15.2805,25.5408,10.771
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,1,5,12.4117,19.7305,8.102
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,2,10,12.8526,20.758,8.472
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,3,15,13.1785,21.5861,8.576
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,4,20,13.5323,22.283,8.822
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,5,25,13.7875,22.8892,8.97
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,6,30,13.9955,23.3613,9.073
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,7,35,14.3018,23.8467,9.387
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,8,40,14.515,24.2326,9.635
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,9,45,14.7111,24.5915,9.748
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,10,50,14.8744,24.9205,9.778
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,11,55,15.0428,25.1955,9.872
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,12,60,15.3239,25.6204,10.129
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,1,5,12.5362,19.8454,8.298
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,2,10,12.9786,20.8891,8.559
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,3,15,13.3567,21.6894,8.764
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,4,20,13.6685,22.3658,9.006
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,5,25,13.9309,22.9344,9.173
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,6,30,14.1721,23.3997,9.359
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,7,35,14.4022,23.834,9.486
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,8,40,14.6291,24.2425,9.663
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,9,45,14.8084,24.5756,9.797
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,10,50,14.9941,24.8705,9.969
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,11,55,15.1746,25.1903,10.07
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,12,60,15.4848,25.6161,10.32
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,1,5,12.3694,19.6904,8.047
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,2,10,12.796,20.7073,8.417
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,3,15,13.1044,21.5011,8.531
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,4,20,13.41,22.2022,8.734
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,5,25,13.6632,22.7378,8.849
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,6,30,13.9104,23.2336,8.994
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,7,35,14.138,23.7532,9.384
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,8,40,14.3377,24.0915,9.553
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,9,45,14.5396,24.381,9.448
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,10,50,14.7172,24.7448,9.611
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,11,55,14.8987,25.045,9.902
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,12,60,15.1836,25.457,10.019
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,1,5,12.3626,19.6799,8.107
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,2,10,12.7707,20.6784,8.361
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,3,15,13.1236,21.4594,8.564
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,4,20,13.4344,22.1518,8.77
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,5,25,13.6977,22.7173,8.939
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,6,30,13.9243,23.1888,9.109
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,7,35,14.1407,23.6002,9.232
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,8,40,14.3358,23.9475,9.394
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,9,45,14.5386,24.301,9.536
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,10,50,14.7137,24.6317,9.661
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,11,55,14.8982,24.9102,9.802
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,12,60,15.1711,25.3096,10.039
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,1,5,12.4231,19.7514,8.078
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,2,10,12.8462,20.7703,8.343
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,3,15,13.1982,21.5608,8.547
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,4,20,13.5012,22.2176,8.753
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,5,25,13.7577,22.7699,8.949
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,6,30,13.9762,23.2163,9.078
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,7,35,14.2036,23.649,9.231
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,8,40,14.4052,23.9844,9.388
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,9,45,14.5895,24.3112,9.517
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,10,50,14.7675,24.6301,9.645
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,11,55,14.9521,24.9142,9.771
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,12,60,15.2412,25.3412,10.034
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,1,5,12.4054,19.6685,8.128
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,2,10,12.886,20.7392,8.697
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,3,15,13.2697,21.5615,8.924
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,4,20,13.5503,22.2492,9.075
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,5,25,13.7237,22.8128,8.946
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,6,30,13.9535,23.2612,9.084
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,7,35,14.2447,23.7072,9.386
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,8,40,14.4426,24.1084,9.623
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,9,45,14.5786,24.4269,9.554
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,10,50,14.7737,24.8036,9.704
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,11,55,14.9665,25.0873,9.785
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,12,60,15.1999,25.4734,10.052
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,1,5,12.5868,19.8595,8.347
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,2,10,12.9721,20.9279,8.473
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,3,15,13.3602,21.7905,8.724
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,4,20,13.6651,22.5525,8.942
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,5,25,14.0281,23.2683,9.494
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,6,30,14.2311,23.7612,9.321
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,7,35,14.4779,24.2484,9.453
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,8,40,14.7339,24.7482,9.811
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,9,45,14.9523,25.1376,9.822
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,10,50,15.1655,25.4794,10.218
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,11,55,15.3072,25.7608,10.198
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,12,60,15.5694,26.1618,10.389
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,1,5,12.4692,19.8143,8.334
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,2,10,12.9116,20.8677,8.611
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,3,15,13.2896,21.6909,8.807
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,4,20,13.6233,22.4194,9.054
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,5,25,13.8794,23.002,9.221
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,6,30,14.1319,23.5257,9.393
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,7,35,14.3717,23.996,9.534
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,8,40,14.6007,24.4147,9.69
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,9,45,14.8004,24.7943,9.821
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,10,50,14.9764,25.0841,9.981
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,11,55,15.1618,25.4167,10.074
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,12,60,15.4596,25.8376,10.341
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,1,5,12.4511,19.7451,8.056
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,2,10,12.8771,20.7681,8.331
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,3,15,13.2217,21.5354,8.535
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,4,20,13.5162,22.1954,8.724
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,5,25,13.783,22.7587,8.901
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,6,30,13.9976,23.1862,9.062
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,7,35,14.2411,23.6381,9.21
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,8,40,14.4336,24.0045,9.342
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,9,45,14.6362,24.3576,9.52
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,10,50,14.8008,24.6184,9.632
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,11,55,15.0044,24.9558,9.801
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,12,60,15.2778,25.3933,10.014
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,1,5,12.4111,19.7033,8.068
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,2,10,12.8292,20.709,8.318
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,3,15,13.1792,21.4869,8.563
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,4,20,13.4943,22.1806,8.748
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,5,25,13.7599,22.748,8.943
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,6,30,13.9495,23.166,9.072
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,7,35,14.1801,23.5865,9.219
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,8,40,14.3837,23.9224,9.332
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,9,45,14.583,24.2651,9.493
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,10,50,14.7375,24.5324,9.621
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,11,55,14.9484,24.8743,9.765
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,12,60,15.2162,25.2543,9.969
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,1,5,12.4018,19.7235,8.062
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,2,10,12.8209,20.7451,8.351
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,3,15,13.1781,21.5522,8.562
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,4,20,13.4835,22.228,8.739
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,5,25,13.7503,22.805,8.924
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,6,30,13.9754,23.2765,9.062
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,7,35,14.2058,23.7257,9.229
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,8,40,14.4146,24.0917,9.378
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,9,45,14.5952,24.3928,9.509
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,10,50,14.7786,24.7384,9.656
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,11,55,14.9686,25.0223,9.815
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,12,60,15.2446,25.43,10.029
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,1,5,12.3726,19.6814,8.026
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,2,10,12.7834,20.694,8.284
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,3,15,13.1323,21.4635,8.507
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,4,20,13.4253,22.1234,8.673
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,5,25,13.6825,22.6732,8.833
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,6,30,13.8967,23.106,9.006
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,7,35,14.1353,23.5434,9.156
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,8,40,14.3369,23.9346,9.309
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,9,45,14.5337,24.2665,9.433
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,10,50,14.7184,24.5782,9.599
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,11,55,14.8987,24.8918,9.759
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,12,60,15.1649,25.3116,9.935
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,1,5,12.3519,19.6673,8.074
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,2,10,12.7603,20.6831,8.283
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,3,15,13.1017,21.4524,8.513
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,4,20,13.4226,22.163,8.711
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,5,25,13.6871,22.7344,8.889
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,6,30,13.8842,23.1739,9.03
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,7,35,14.1209,23.6196,9.174
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,8,40,14.3234,23.9805,9.314
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,9,45,14.527,24.3173,9.471
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,10,50,14.6768,24.5869,9.613
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,11,55,14.8795,24.906,9.724
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,12,60,15.1365,25.2785,9.958
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,1,5,12.3117,19.6479,8.063
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,2,10,12.7181,20.6599,8.327
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,3,15,13.0839,21.4773,8.548
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,4,20,13.3858,22.1601,8.715
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,5,25,13.6419,22.7158,8.878
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,6,30,13.8726,23.1944,9.041
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,7,35,14.0984,23.6329,9.168
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,8,40,14.3012,23.9962,9.327
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,9,45,14.4866,24.2915,9.476
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,10,50,14.6722,24.6507,9.584
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,11,55,14.86,24.9244,9.744
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,12,60,15.1211,25.3166,9.961

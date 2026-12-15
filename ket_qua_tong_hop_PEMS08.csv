@@ -1,0 +1,17 @@
+﻿cau_hinh,run_name,seed,best_epoch,val_mae,test_mae,test_rmse,test_mape_pct,sec_per_epoch
+Baseline (code gốc),PEMS08_baseline_e50_s1,1,47,14.1476,14.0642,23.2465,9.412,114.0
+Baseline (code gốc),PEMS08_baseline_e50_s2,2,50,14.125,14.0529,23.2325,9.851,119.2
+Baseline (code gốc),PEMS08_baseline_e50_s6666,6666,49,14.1232,14.0439,23.2513,9.214,120.7
+Đợt 1: improved (tất cả thay đổi),PEMS08_improved_e50_s6666,6666,44,14.2858,14.178,23.2877,9.372,109.8
+Đợt 2: baseline + shuffle,PEMS08_baseline_shuffle1_e50_s6666,6666,49,14.0261,13.9223,23.1287,9.124,113.7
+Đợt 2: baseline + EMA,PEMS08_baseline_ema1_e50_s6666,6666,50,14.0226,13.926,23.048,9.126,120.0
+Đợt 2: baseline + flatcos,PEMS08_baseline_schedflatcos_e50_s6666,6666,50,14.0916,13.9885,23.093,9.111,113.8
+Đợt 2: baseline + sửa memory3,PEMS08_baseline_modelimproved_fix_memory31_e50_s6666,6666,47,14.0836,13.9996,23.1583,9.246,109.3
+Đợt 2: baseline + node embedding,PEMS08_baseline_modelimproved_node_emb1_e50_s6666,6666,49,14.3318,14.2541,23.6413,9.433,102.7
+Đợt 2: improved bỏ flatcos,PEMS08_improved_schednone_e50_s6666,6666,50,14.233,14.1396,23.4053,9.405,108.4
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s1,1,50,14.1118,14.02,23.0964,9.094,100.4
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s2,2,50,14.0572,13.9727,23.0357,9.093,100.3
+Đợt 3: ứng viên A (shuffle+EMA+flatcos+memory3),PEMS08_improved_node_emb0_e50_s6666,6666,50,14.0452,13.9848,23.1443,9.11,100.4
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s1,1,50,14.0056,13.9234,23.0223,9.043,104.7
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s2,2,50,13.9741,13.906,23.0469,9.063,104.8
+Đợt 3: ứng viên B = FINAL (shuffle+EMA+memory3),PEMS08_baseline_modelimproved_fix_memory31_shuffle1_ema1_e50_s6666,6666,50,13.9368,13.8795,23.0557,9.069,104.6

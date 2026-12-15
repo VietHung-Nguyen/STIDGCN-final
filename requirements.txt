@@ -1,0 +1,8 @@
+# Cài bằng:  pip install -r requirements.txt
+# torch: bản mặc định trên PyPI chạy được CPU. Muốn dùng GPU NVIDIA, cài torch theo lệnh ở https://pytorch.org/get-started/locally/ TRƯỚC, rồi mới chạy lệnh trên.
+torch>=2.0
+captum>=0.7
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scipy>=1.10

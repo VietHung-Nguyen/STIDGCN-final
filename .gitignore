@@ -1,0 +1,11 @@
+data/
+checkpoints/
+runs/
+smoke/
+xai_output/
+xai_output_results.zip
+*.pt
+*.pth
+__pycache__/
+.venv/
+.idea/
